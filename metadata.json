@@ -1,0 +1,6 @@
+{
+  "name": "SkillScope",
+  "description": "Career intelligence dashboard for analyzing job market skill demand, K-Means role clusters, skill gaps, and role recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
